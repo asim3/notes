@@ -48,11 +48,11 @@ curl "https://api.telegram.org/bot${T_TOKEN}/sendMessage" \
 ## send text (JSON)
 As JSON body (cleaner for scripts/pipelines)
 ```bash
-curl -X POST "https://api.telegram.org/bot${T_TOKEN}/sendMessage" \
+curl -s -X POST "https://api.telegram.org/bot${T_TOKEN}/sendMessage" \
   -H "Content-Type: application/json" \
   -d '{
     "chat_id": "1234567890",
     "text": "Deployment finished ✅",
     "parse_mode": "HTML"
-  }'
+  }' | jq
 ```

@@ -20,7 +20,7 @@
 ```bash
 export T_TOKEN=1234567890:XYZABCx9xx8xxx7xxx-XXXxxxXx123xxx
 
-curl https://api.telegram.org/bot${T_TOKEN}/getMe
+curl -s https://api.telegram.org/bot${T_TOKEN}/getMe | jq
 # {
 #   "ok": true,
 #   "result": {
