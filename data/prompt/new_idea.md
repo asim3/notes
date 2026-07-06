@@ -32,3 +32,10 @@ What you want to do. Enough detail to evaluate, not every edge case.
 
 **More detail:** [link, if applicable]
 ```
+
+
+## Minimum PRD
+```md
+Consolidate everything the docs expresses into the minimum requirement documentation (usually one PRD.md, exactly to the point)
+moves all superseded working docs into a local archive/ dir
+```
